@@ -1,0 +1,7 @@
+﻿@host = http://localhost:5296
+
+### תיק העבודות שלי
+GET {{host}}/api/github/portfolio
+
+### חיפוש repositories ציבוריים
+GET {{host}}/api/github/search?name=cv&language=CSharp
